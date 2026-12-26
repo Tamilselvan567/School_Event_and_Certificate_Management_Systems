@@ -1,0 +1,12 @@
+HOW TO UPDATE (your data is NOT touched)
+
+1. Close the app (press Ctrl + C in its window, or close the black START_HERE window).
+2. Make a backup first: log in as administrator > Settings & Backup > Create a backup now > Download this backup.
+3. Unzip this file. Copy the unzipped folder's contents INTO your existing project folder
+   and choose "Replace the files in the destination" when Windows asks.
+   This package has no data, uploads, certificates, backups, assets or logs folders,
+   so nothing of yours can be overwritten.
+4. Start the app again (double-click START_HERE.bat, or: python -m streamlit run app.py).
+
+Your database upgrades itself if needed and keeps everything.
+You do NOT need to reinstall libraries. (The old qrcode and tzdata libraries are simply no longer used.)

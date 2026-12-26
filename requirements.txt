@@ -1,0 +1,4 @@
+# The only libraries the website needs. (pandas and tzdata come automatically with streamlit.)
+streamlit>=1.66,<2
+reportlab>=4.0
+Pillow>=10.0
